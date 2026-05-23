@@ -1,0 +1,10 @@
+{
+  "name": "MyBotGw",
+  "version": "1.0",
+  "authors": ["Nafisya"],
+  "description": "bot yang dibuat berdasarkan pendekatan greedy yang dikombinasikan dengan prediksi pergerakan musuh.",
+  "homepage": "",
+  "countryCodes": ["id"],
+  "platform": ".Net 6.0",
+  "programmingLang": "C# 10.0"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Alif",
+  "version": "2.0",
+  "authors": ["Revin Agus Saputra"],
+  "description": "Greedy adaptive melee hunter with target prioritization, predictive aim, adaptive firepower, evasive orbit movement, and anti-wall escape logic.",
+  "homepage": "",
+  "countryCodes": ["id"],
+  "platform": ".Net 6.0",
+  "programmingLang": "C# 10.0"
+}
